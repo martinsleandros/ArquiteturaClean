@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ArquiteturaClean.csproj" />
+  <Project Path="ArquiteturaClean.Application/ArquiteturaClean.Application.csproj" />
+  <Project Path="ArquiteturaClean.Domain/ArquiteturaClean.Domain.csproj" />
+  <Project Path="ArquiteturaClean.Infrastructure/ArquiteturaClean.Infrastructure.csproj" />
+  <Project Path="ArquiteturaClean.Tests/ArquiteturaClean.Tests.csproj" />
+</Solution>
